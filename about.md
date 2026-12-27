@@ -1,1 +1,1 @@
-log = ljkbhj bif cu
+log = log = log
